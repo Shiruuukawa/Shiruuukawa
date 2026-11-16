@@ -7,4 +7,3 @@
     </div>
 </div>
 <br/>
-<img src="raiden.gif" width="100%"/>
